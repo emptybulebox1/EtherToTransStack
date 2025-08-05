@@ -1,0 +1,16 @@
+client  prepare to send packet 阻塞，导致server阻塞在收包，进而关闭。
+
+normal_reply 处client阻塞， server阻塞在read
+
+14 __wrap_read      prepare to send packet \n IP packet sent successfully  
+已经成功发包，为什么还阻塞？！
+
+wireshark抓包，感觉是配合不好，不必要/错误的重传占用了非常多的时间？2sec
+
+应该是错误的序列号导致的， 而且是重传时候的，要么是条件不对，要么是产生了不明所以的序列。
+
+将TCP重传时间提前了2秒
+
+会不会是重传号不对，然后导致的？ 或者我再将TCP重传时间提前
+
+不是重传号不对，是有一个或多个发包的号不对，导致ack有错误， 于是显示重传号不对。

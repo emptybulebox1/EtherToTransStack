@@ -38,7 +38,7 @@ void str_cli(FILE *fp, int sockfd, int sleep_) {
       exit(1);
     }
 
-    // fputs(recvline, stdout);
+   //  fputs(recvline, stdout);
   }
 }
 
@@ -62,7 +62,7 @@ void cli_client(const char* addr, int sleep_) {
   str_cli(fp, sockfd, sleep_);
   fclose(fp);
   
-  close(sockfd);
+  Close(sockfd);
 }
 
 int main(int argc, char *argv[]) {

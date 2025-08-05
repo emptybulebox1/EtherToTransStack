@@ -36,6 +36,8 @@ void Inet_pton(int af, const char *src, void *dst);
 
 int Fork();
 
+int Close(int sockfd);
+
 void Setns(const char *name);
 
 #endif //EVAL_UNP_H

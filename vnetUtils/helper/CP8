@@ -1,0 +1,6 @@
+#!/bin/bash
+./vdo rm -f ../../checkpoints/CP8_client.txt
+./vdo rm -f ../../checkpoints/CP8_server.txt
+./vdo sudo bash ./execNS ns1 ../../checkpoints/echo_server > ../../checkpoints/CP8_server.txt &
+./vdo sleep 3
+./vdo sudo bash ./execNS ns2 ../../checkpoints/echo_client 10.100.1.1 > ../../checkpoints/CP8_client.txt &

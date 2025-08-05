@@ -1,0 +1,617 @@
+Flat profile:
+
+Each sample counts as 0.01 seconds.
+  %   cumulative   self              self     total           
+ time   seconds   seconds    calls  ms/call  ms/call  name    
+ 57.04      1.95     1.95 18696420     0.00     0.00  TCPThreadRoutine
+ 15.21      2.47     0.52        5   104.03   104.03  __wrap_write
+  8.77      2.77     0.30        6    50.02    69.19  __wrap_read
+  5.26      2.95     0.18 34950801     0.00     0.00  checkRetrans
+  3.36      3.07     0.12 106929557     0.00     0.00  getSeq
+  3.22      3.18     0.11 34987698     0.00     0.00  checkSendBuffer
+  2.34      3.26     0.08        1    80.03   130.04  __wrap_accept
+  1.75      3.32     0.06        1    60.02    60.02  __wrap_close
+  1.46      3.37     0.05 33830689     0.00     0.00  popListenQueue
+  0.44      3.38     0.02       14     1.07     1.07  TCPBufferPos
+  0.29      3.39     0.01       17     0.59     0.59  storePacket
+  0.29      3.40     0.01        6     1.67     2.74  writeReceiveBuffer
+  0.29      3.41     0.01        1    10.00    10.00  pushListenQueue
+  0.29      3.42     0.01                             TCPMainThread
+  0.00      3.42     0.00       44     0.00     0.00  compare_mac_addr
+  0.00      3.42     0.00       37     0.00     0.00  get_time_ms
+  0.00      3.42     0.00       34     0.00     0.00  is_broadcast_mac
+  0.00      3.42     0.00       28     0.00     0.00  find_arp_record
+  0.00      3.42     0.00       21     0.00     0.00  sendFrame
+  0.00      3.42     0.00       19     0.00     0.53  IPEthCallback
+  0.00      3.42     0.00       19     0.00     1.39  processTCPPacket
+  0.00      3.42     0.00       18     0.00     0.00  forwardPacket
+  0.00      3.42     0.00       18     0.00     0.00  get_checksum
+  0.00      3.42     0.00       18     0.00     0.00  makeTCPPacket
+  0.00      3.42     0.00       18     0.00     0.00  routing_query
+  0.00      3.42     0.00       18     0.00     0.00  sendIPPacket
+  0.00      3.42     0.00       18     0.00     0.00  sendTCPPacket
+  0.00      3.42     0.00       18     0.00     0.00  tcp_checksum
+  0.00      3.42     0.00       17     0.00     0.00  findFreeBufferListID
+  0.00      3.42     0.00       17     0.00     0.00  findSocket
+  0.00      3.42     0.00       14     0.00     0.00  insertBufferList
+  0.00      3.42     0.00       13     0.00     0.00  deleteBufferList
+  0.00      3.42     0.00       13     0.00     0.00  maintainReceiveBuffer
+  0.00      3.42     0.00       13     0.00     0.00  maintainSendBuffer
+  0.00      3.42     0.00       11     0.00     0.00  sendBoardcastFrame
+  0.00      3.42     0.00        9     0.00     0.00  arp_frame_handler
+  0.00      3.42     0.00        8     0.00     0.00  send_arp_boardcast
+  0.00      3.42     0.00        6     0.00     0.00  routing_frame_handler
+  0.00      3.42     0.00        5     0.00     0.00  TCPBufferLen
+  0.00      3.42     0.00        5     0.00     0.00  writeSendBuffer
+  0.00      3.42     0.00        5     0.00   104.03  writen
+  0.00      3.42     0.00        4     0.00     0.00  initBufferList
+  0.00      3.42     0.00        4     0.00     0.00  send_route_request
+  0.00      3.42     0.00        3     0.00     0.00  setFrameReceiveCallback
+  0.00      3.42     0.00        2     0.00     0.00  find_evict_arp_record
+  0.00      3.42     0.00        2     0.00     0.00  find_free_socket_id
+  0.00      3.42     0.00        2     0.00     0.00  initStreamReceive
+  0.00      3.42     0.00        2     0.00     0.00  initStreamSend
+  0.00      3.42     0.00        2     0.00     0.00  initTCPBuffer
+  0.00      3.42     0.00        2     0.00     0.00  update_routing_table
+  0.00      3.42     0.00        1     0.00   130.04  Accept
+  0.00      3.42     0.00        1     0.00     0.00  Bind
+  0.00      3.42     0.00        1     0.00    60.02  Close
+  0.00      3.42     0.00        1     0.00     0.00  IP_init
+  0.00      3.42     0.00        1     0.00     0.00  Listen
+  0.00      3.42     0.00        1     0.00     0.00  Socket
+  0.00      3.42     0.00        1     0.00     0.00  __wrap_bind
+  0.00      3.42     0.00        1     0.00     0.00  __wrap_listen
+  0.00      3.42     0.00        1     0.00     0.00  __wrap_socket
+  0.00      3.42     0.00        1     0.00     0.00  addDevice
+  0.00      3.42     0.00        1     0.00     0.00  arp_init
+  0.00      3.42     0.00        1     0.00     0.00  arp_routine
+  0.00      3.42     0.00        1     0.00     0.00  clean_socket
+  0.00      3.42     0.00        1     0.00     0.00  getDeviceIPAddress
+  0.00      3.42     0.00        1     0.00     0.00  get_ip_addr
+  0.00      3.42     0.00        1     0.00     0.00  get_ip_mask_addr
+  0.00      3.42     0.00        1     0.00     0.00  get_mac_addr
+  0.00      3.42     0.00        1     0.00     0.00  initDevice
+  0.00      3.42     0.00        1     0.00     0.00  initListenQueue
+  0.00      3.42     0.00        1     0.00     0.00  initTCPStack
+  0.00      3.42     0.00        1     0.00     0.00  init_mutex
+  0.00      3.42     0.00        1     0.00     0.00  init_routing_entry
+  0.00      3.42     0.00        1     0.00     0.00  listenQueueLen
+  0.00      3.42     0.00        1     0.00     0.00  print_ip_addr
+  0.00      3.42     0.00        1     0.00     0.00  print_mac_address
+  0.00      3.42     0.00        1     0.00     0.00  routing_init
+  0.00      3.42     0.00        1     0.00     0.00  routing_routine
+  0.00      3.42     0.00        1     0.00     0.00  setIPPacketReceiveCallback
+  0.00      3.42     0.00        1     0.00    10.00  start_capture
+  0.00      3.42     0.00        1     0.00   995.32  str_echo
+
+ %         the percentage of the total running time of the
+time       program used by this function.
+
+cumulative a running sum of the number of seconds accounted
+ seconds   for by this function and those listed above it.
+
+ self      the number of seconds accounted for by this
+seconds    function alone.  This is the major sort for this
+           listing.
+
+calls      the number of times this function was invoked, if
+           this function is profiled, else blank.
+
+ self      the average number of milliseconds spent in this
+ms/call    function per call, if this function is profiled,
+	   else blank.
+
+ total     the average number of milliseconds spent in this
+ms/call    function and its descendents per call, if this
+	   function is profiled, else blank.
+
+name       the name of the function.  This is the minor sort
+           for this listing. The index shows the location of
+	   the function in the gprof listing. If the index is
+	   in parenthesis it shows where it would appear in
+	   the gprof listing if it were to be printed.
+
+Copyright (C) 2012-2020 Free Software Foundation, Inc.
+
+Copying and distribution of this file, with or without modification,
+are permitted in any medium without royalty provided the copyright
+notice and this notice are preserved.
+
+		     Call graph (explanation follows)
+
+
+granularity: each sample hit covers 2 byte(s) for 0.29% of 3.42 seconds
+
+index % time    self  children    called     name
+                                                 <spontaneous>
+[1]     66.8    0.01    2.28                 TCPMainThread [1]
+                1.95    0.33 18696420/18696420     TCPThreadRoutine [2]
+-----------------------------------------------
+                1.95    0.33 18696420/18696420     TCPMainThread [1]
+[2]     66.5    1.95    0.33 18696420         TCPThreadRoutine [2]
+                0.18    0.00 34950801/34950801     checkRetrans [8]
+                0.11    0.01 34987698/34987698     checkSendBuffer [11]
+                0.00    0.03      19/19          processTCPPacket [16]
+                0.00    0.00      18/18          makeTCPPacket [31]
+                0.00    0.00      18/18          sendIPPacket [33]
+-----------------------------------------------
+                                                 <spontaneous>
+[3]     32.9    0.00    1.13                 main [3]
+                0.00    1.00       1/1           str_echo [4]
+                0.00    0.13       1/1           Accept [9]
+                0.00    0.00       1/1           Socket [60]
+                0.00    0.00       1/1           Bind [57]
+                0.00    0.00       1/1           Listen [59]
+-----------------------------------------------
+                0.00    1.00       1/1           main [3]
+[4]     29.1    0.00    1.00       1         str_echo [4]
+                0.00    0.52       5/5           writen [5]
+                0.30    0.12       6/6           __wrap_read [7]
+                0.00    0.06       1/1           Close [13]
+-----------------------------------------------
+                0.00    0.52       5/5           str_echo [4]
+[5]     15.2    0.00    0.52       5         writen [5]
+                0.52    0.00       5/5           __wrap_write [6]
+-----------------------------------------------
+                0.52    0.00       5/5           writen [5]
+[6]     15.2    0.52    0.00       5         __wrap_write [6]
+                0.00    0.00       5/106929557     getSeq [12]
+                0.00    0.00       5/5           TCPBufferLen [46]
+                0.00    0.00       5/5           writeSendBuffer [47]
+-----------------------------------------------
+                0.30    0.12       6/6           str_echo [4]
+[7]     12.1    0.30    0.12       6         __wrap_read [7]
+                0.12    0.00 106929540/106929557     getSeq [12]
+                0.00    0.00       6/13          deleteBufferList [39]
+-----------------------------------------------
+                0.18    0.00 34950801/34950801     TCPThreadRoutine [2]
+[8]      5.4    0.18    0.00 34950801         checkRetrans [8]
+                0.00    0.00       3/14          TCPBufferPos [18]
+                0.00    0.00       3/18          sendTCPPacket [34]
+-----------------------------------------------
+                0.00    0.13       1/1           main [3]
+[9]      3.8    0.00    0.13       1         Accept [9]
+                0.08    0.05       1/1           __wrap_accept [10]
+-----------------------------------------------
+                0.08    0.05       1/1           Accept [9]
+[10]     3.8    0.08    0.05       1         __wrap_accept [10]
+                0.05    0.00 33830689/33830689     popListenQueue [15]
+                0.00    0.00       2/4           initBufferList [48]
+                0.00    0.00       1/2           find_free_socket_id [52]
+                0.00    0.00       1/2           initStreamReceive [53]
+                0.00    0.00       1/2           initStreamSend [54]
+                0.00    0.00       1/14          insertBufferList [38]
+                0.00    0.00       1/18          sendTCPPacket [34]
+-----------------------------------------------
+                0.11    0.01 34987698/34987698     TCPThreadRoutine [2]
+[11]     3.4    0.11    0.01 34987698         checkSendBuffer [11]
+                0.01    0.00       5/14          TCPBufferPos [18]
+                0.00    0.00       5/14          insertBufferList [38]
+                0.00    0.00       5/18          sendTCPPacket [34]
+-----------------------------------------------
+                0.00    0.00       5/106929557     __wrap_write [6]
+                0.00    0.00      12/106929557     writeReceiveBuffer [17]
+                0.12    0.00 106929540/106929557     __wrap_read [7]
+[12]     3.4    0.12    0.00 106929557         getSeq [12]
+-----------------------------------------------
+                0.00    0.06       1/1           str_echo [4]
+[13]     1.8    0.00    0.06       1         Close [13]
+                0.06    0.00       1/1           __wrap_close [14]
+-----------------------------------------------
+                0.06    0.00       1/1           Close [13]
+[14]     1.8    0.06    0.00       1         __wrap_close [14]
+                0.00    0.00       1/14          insertBufferList [38]
+                0.00    0.00       1/18          sendTCPPacket [34]
+-----------------------------------------------
+                0.05    0.00 33830689/33830689     __wrap_accept [10]
+[15]     1.5    0.05    0.00 33830689         popListenQueue [15]
+-----------------------------------------------
+                0.00    0.03      19/19          TCPThreadRoutine [2]
+[16]     0.8    0.00    0.03      19         processTCPPacket [16]
+                0.01    0.01       6/6           writeReceiveBuffer [17]
+                0.01    0.00       1/1           pushListenQueue [21]
+                0.00    0.00      17/17          findSocket [37]
+                0.00    0.00      13/13          maintainReceiveBuffer [40]
+                0.00    0.00      13/13          maintainSendBuffer [41]
+                0.00    0.00       8/18          sendTCPPacket [34]
+                0.00    0.00       7/14          insertBufferList [38]
+                0.00    0.00       2/2           initTCPBuffer [55]
+-----------------------------------------------
+                0.01    0.01       6/6           processTCPPacket [16]
+[17]     0.5    0.01    0.01       6         writeReceiveBuffer [17]
+                0.01    0.00       6/14          TCPBufferPos [18]
+                0.00    0.00      12/106929557     getSeq [12]
+-----------------------------------------------
+                0.00    0.00       3/14          checkRetrans [8]
+                0.01    0.00       5/14          checkSendBuffer [11]
+                0.01    0.00       6/14          writeReceiveBuffer [17]
+[18]     0.4    0.02    0.00      14         TCPBufferPos [18]
+-----------------------------------------------
+                0.00    0.01      19/19          start_capture [22]
+[19]     0.3    0.00    0.01      19         IPEthCallback [19]
+                0.01    0.00      17/17          storePacket [20]
+-----------------------------------------------
+                0.01    0.00      17/17          IPEthCallback [19]
+[20]     0.3    0.01    0.00      17         storePacket [20]
+-----------------------------------------------
+                0.01    0.00       1/1           processTCPPacket [16]
+[21]     0.3    0.01    0.00       1         pushListenQueue [21]
+                0.00    0.00       1/1           listenQueueLen [74]
+-----------------------------------------------
+                0.00    0.01       1/1           start_capture_pthread [23]
+[22]     0.3    0.00    0.01       1         start_capture [22]
+                0.00    0.01      19/19          IPEthCallback [19]
+                0.00    0.00      35/44          compare_mac_addr [24]
+                0.00    0.00      16/34          is_broadcast_mac [26]
+                0.00    0.00       9/9           arp_frame_handler [43]
+                0.00    0.00       6/6           routing_frame_handler [45]
+-----------------------------------------------
+                                                 <spontaneous>
+[23]     0.3    0.00    0.01                 start_capture_pthread [23]
+                0.00    0.01       1/1           start_capture [22]
+-----------------------------------------------
+                0.00    0.00       9/44          update_routing_table [56]
+                0.00    0.00      35/44          start_capture [22]
+[24]     0.0    0.00    0.00      44         compare_mac_addr [24]
+-----------------------------------------------
+                0.00    0.00       9/37          arp_frame_handler [43]
+                0.00    0.00      28/37          find_arp_record [27]
+[25]     0.0    0.00    0.00      37         get_time_ms [25]
+-----------------------------------------------
+                0.00    0.00      16/34          start_capture [22]
+                0.00    0.00      18/34          forwardPacket [29]
+[26]     0.0    0.00    0.00      34         is_broadcast_mac [26]
+-----------------------------------------------
+                0.00    0.00      10/28          arp_frame_handler [43]
+                0.00    0.00      18/28          forwardPacket [29]
+[27]     0.0    0.00    0.00      28         find_arp_record [27]
+                0.00    0.00      28/37          get_time_ms [25]
+-----------------------------------------------
+                0.00    0.00       3/21          routing_frame_handler [45]
+                0.00    0.00      18/21          forwardPacket [29]
+[28]     0.0    0.00    0.00      21         sendFrame [28]
+-----------------------------------------------
+                0.00    0.00      18/18          sendIPPacket [33]
+[29]     0.0    0.00    0.00      18         forwardPacket [29]
+                0.00    0.00      18/18          routing_query [32]
+                0.00    0.00      18/18          get_checksum [30]
+                0.00    0.00      18/34          is_broadcast_mac [26]
+                0.00    0.00      18/28          find_arp_record [27]
+                0.00    0.00      18/21          sendFrame [28]
+                0.00    0.00       1/8           send_arp_boardcast [44]
+-----------------------------------------------
+                0.00    0.00      18/18          forwardPacket [29]
+[30]     0.0    0.00    0.00      18         get_checksum [30]
+-----------------------------------------------
+                0.00    0.00      18/18          TCPThreadRoutine [2]
+[31]     0.0    0.00    0.00      18         makeTCPPacket [31]
+                0.00    0.00      18/18          tcp_checksum [35]
+-----------------------------------------------
+                0.00    0.00      18/18          forwardPacket [29]
+[32]     0.0    0.00    0.00      18         routing_query [32]
+-----------------------------------------------
+                0.00    0.00      18/18          TCPThreadRoutine [2]
+[33]     0.0    0.00    0.00      18         sendIPPacket [33]
+                0.00    0.00      18/18          forwardPacket [29]
+-----------------------------------------------
+                0.00    0.00       1/18          __wrap_accept [10]
+                0.00    0.00       1/18          __wrap_close [14]
+                0.00    0.00       3/18          checkRetrans [8]
+                0.00    0.00       5/18          checkSendBuffer [11]
+                0.00    0.00       8/18          processTCPPacket [16]
+[34]     0.0    0.00    0.00      18         sendTCPPacket [34]
+-----------------------------------------------
+                0.00    0.00      18/18          makeTCPPacket [31]
+[35]     0.0    0.00    0.00      18         tcp_checksum [35]
+-----------------------------------------------
+                0.00    0.00       4/17          initBufferList [48]
+                0.00    0.00      13/17          insertBufferList [38]
+[36]     0.0    0.00    0.00      17         findFreeBufferListID [36]
+-----------------------------------------------
+                0.00    0.00      17/17          processTCPPacket [16]
+[37]     0.0    0.00    0.00      17         findSocket [37]
+-----------------------------------------------
+                0.00    0.00       1/14          __wrap_accept [10]
+                0.00    0.00       1/14          __wrap_close [14]
+                0.00    0.00       5/14          checkSendBuffer [11]
+                0.00    0.00       7/14          processTCPPacket [16]
+[38]     0.0    0.00    0.00      14         insertBufferList [38]
+                0.00    0.00      13/17          findFreeBufferListID [36]
+-----------------------------------------------
+                0.00    0.00       6/13          __wrap_read [7]
+                0.00    0.00       7/13          maintainSendBuffer [41]
+[39]     0.0    0.00    0.00      13         deleteBufferList [39]
+-----------------------------------------------
+                0.00    0.00      13/13          processTCPPacket [16]
+[40]     0.0    0.00    0.00      13         maintainReceiveBuffer [40]
+-----------------------------------------------
+                0.00    0.00      13/13          processTCPPacket [16]
+[41]     0.0    0.00    0.00      13         maintainSendBuffer [41]
+                0.00    0.00       7/13          deleteBufferList [39]
+-----------------------------------------------
+                0.00    0.00       3/11          send_route_request [49]
+                0.00    0.00       8/11          send_arp_boardcast [44]
+[42]     0.0    0.00    0.00      11         sendBoardcastFrame [42]
+-----------------------------------------------
+                0.00    0.00       9/9           start_capture [22]
+[43]     0.0    0.00    0.00       9         arp_frame_handler [43]
+                0.00    0.00      10/28          find_arp_record [27]
+                0.00    0.00       9/37          get_time_ms [25]
+                0.00    0.00       2/2           find_evict_arp_record [51]
+-----------------------------------------------
+                0.00    0.00       1/8           forwardPacket [29]
+                0.00    0.00       7/8           arp_routine [63]
+[44]     0.0    0.00    0.00       8         send_arp_boardcast [44]
+                0.00    0.00       8/11          sendBoardcastFrame [42]
+-----------------------------------------------
+                0.00    0.00       6/6           start_capture [22]
+[45]     0.0    0.00    0.00       6         routing_frame_handler [45]
+                0.00    0.00       3/21          sendFrame [28]
+-----------------------------------------------
+                0.00    0.00       5/5           __wrap_write [6]
+[46]     0.0    0.00    0.00       5         TCPBufferLen [46]
+-----------------------------------------------
+                0.00    0.00       5/5           __wrap_write [6]
+[47]     0.0    0.00    0.00       5         writeSendBuffer [47]
+-----------------------------------------------
+                0.00    0.00       2/4           __wrap_socket [108]
+                0.00    0.00       2/4           __wrap_accept [10]
+[48]     0.0    0.00    0.00       4         initBufferList [48]
+                0.00    0.00       4/17          findFreeBufferListID [36]
+-----------------------------------------------
+                0.00    0.00       4/4           routing_routine [78]
+[49]     0.0    0.00    0.00       4         send_route_request [49]
+                0.00    0.00       3/11          sendBoardcastFrame [42]
+-----------------------------------------------
+                0.00    0.00       1/3           arp_init [62]
+                0.00    0.00       1/3           IP_init [58]
+                0.00    0.00       1/3           routing_init [77]
+[50]     0.0    0.00    0.00       3         setFrameReceiveCallback [50]
+-----------------------------------------------
+                0.00    0.00       2/2           arp_frame_handler [43]
+[51]     0.0    0.00    0.00       2         find_evict_arp_record [51]
+-----------------------------------------------
+                0.00    0.00       1/2           __wrap_socket [108]
+                0.00    0.00       1/2           __wrap_accept [10]
+[52]     0.0    0.00    0.00       2         find_free_socket_id [52]
+-----------------------------------------------
+                0.00    0.00       1/2           __wrap_socket [108]
+                0.00    0.00       1/2           __wrap_accept [10]
+[53]     0.0    0.00    0.00       2         initStreamReceive [53]
+-----------------------------------------------
+                0.00    0.00       1/2           __wrap_socket [108]
+                0.00    0.00       1/2           __wrap_accept [10]
+[54]     0.0    0.00    0.00       2         initStreamSend [54]
+-----------------------------------------------
+                0.00    0.00       2/2           processTCPPacket [16]
+[55]     0.0    0.00    0.00       2         initTCPBuffer [55]
+-----------------------------------------------
+                0.00    0.00       2/2           routing_routine [78]
+[56]     0.0    0.00    0.00       2         update_routing_table [56]
+                0.00    0.00       9/44          compare_mac_addr [24]
+-----------------------------------------------
+                0.00    0.00       1/1           main [3]
+[57]     0.0    0.00    0.00       1         Bind [57]
+                0.00    0.00       1/1           __wrap_bind [106]
+-----------------------------------------------
+                0.00    0.00       1/1           initTCPStack [71]
+[58]     0.0    0.00    0.00       1         IP_init [58]
+                0.00    0.00       1/3           setFrameReceiveCallback [50]
+-----------------------------------------------
+                0.00    0.00       1/1           main [3]
+[59]     0.0    0.00    0.00       1         Listen [59]
+                0.00    0.00       1/1           __wrap_listen [107]
+-----------------------------------------------
+                0.00    0.00       1/1           main [3]
+[60]     0.0    0.00    0.00       1         Socket [60]
+                0.00    0.00       1/1           __wrap_socket [108]
+-----------------------------------------------
+                0.00    0.00       1/1           initTCPStack [71]
+[61]     0.0    0.00    0.00       1         addDevice [61]
+                0.00    0.00       1/1           get_mac_addr [68]
+-----------------------------------------------
+                0.00    0.00       1/1           initTCPStack [71]
+[62]     0.0    0.00    0.00       1         arp_init [62]
+                0.00    0.00       1/3           setFrameReceiveCallback [50]
+-----------------------------------------------
+                0.00    0.00       1/1           arp_routine_pthread [84]
+[63]     0.0    0.00    0.00       1         arp_routine [63]
+                0.00    0.00       7/8           send_arp_boardcast [44]
+-----------------------------------------------
+                0.00    0.00       1/1           __wrap_socket [108]
+[64]     0.0    0.00    0.00       1         clean_socket [64]
+-----------------------------------------------
+                0.00    0.00       1/1           initTCPStack [71]
+[65]     0.0    0.00    0.00       1         getDeviceIPAddress [65]
+                0.00    0.00       1/1           get_ip_addr [66]
+                0.00    0.00       1/1           get_ip_mask_addr [67]
+-----------------------------------------------
+                0.00    0.00       1/1           getDeviceIPAddress [65]
+[66]     0.0    0.00    0.00       1         get_ip_addr [66]
+-----------------------------------------------
+                0.00    0.00       1/1           getDeviceIPAddress [65]
+[67]     0.0    0.00    0.00       1         get_ip_mask_addr [67]
+-----------------------------------------------
+                0.00    0.00       1/1           addDevice [61]
+[68]     0.0    0.00    0.00       1         get_mac_addr [68]
+-----------------------------------------------
+                0.00    0.00       1/1           initTCPStack [71]
+[69]     0.0    0.00    0.00       1         initDevice [69]
+                0.00    0.00       1/1           init_mutex [72]
+-----------------------------------------------
+                0.00    0.00       1/1           __wrap_listen [107]
+[70]     0.0    0.00    0.00       1         initListenQueue [70]
+-----------------------------------------------
+                0.00    0.00       1/1           __libc_csu_init [112]
+[71]     0.0    0.00    0.00       1         initTCPStack [71]
+                0.00    0.00       1/1           initDevice [69]
+                0.00    0.00       1/1           addDevice [61]
+                0.00    0.00       1/1           getDeviceIPAddress [65]
+                0.00    0.00       1/1           print_mac_address [76]
+                0.00    0.00       1/1           print_ip_addr [75]
+                0.00    0.00       1/1           routing_init [77]
+                0.00    0.00       1/1           arp_init [62]
+                0.00    0.00       1/1           IP_init [58]
+                0.00    0.00       1/1           setIPPacketReceiveCallback [79]
+-----------------------------------------------
+                0.00    0.00       1/1           initDevice [69]
+[72]     0.0    0.00    0.00       1         init_mutex [72]
+-----------------------------------------------
+                0.00    0.00       1/1           routing_init [77]
+[73]     0.0    0.00    0.00       1         init_routing_entry [73]
+-----------------------------------------------
+                0.00    0.00       1/1           pushListenQueue [21]
+[74]     0.0    0.00    0.00       1         listenQueueLen [74]
+-----------------------------------------------
+                0.00    0.00       1/1           initTCPStack [71]
+[75]     0.0    0.00    0.00       1         print_ip_addr [75]
+-----------------------------------------------
+                0.00    0.00       1/1           initTCPStack [71]
+[76]     0.0    0.00    0.00       1         print_mac_address [76]
+-----------------------------------------------
+                0.00    0.00       1/1           initTCPStack [71]
+[77]     0.0    0.00    0.00       1         routing_init [77]
+                0.00    0.00       1/1           init_routing_entry [73]
+                0.00    0.00       1/3           setFrameReceiveCallback [50]
+-----------------------------------------------
+                0.00    0.00       1/1           routing_routine_pthread [102]
+[78]     0.0    0.00    0.00       1         routing_routine [78]
+                0.00    0.00       4/4           send_route_request [49]
+                0.00    0.00       2/2           update_routing_table [56]
+-----------------------------------------------
+                0.00    0.00       1/1           initTCPStack [71]
+[79]     0.0    0.00    0.00       1         setIPPacketReceiveCallback [79]
+-----------------------------------------------
+                0.00    0.00       1/1           Bind [57]
+[106]    0.0    0.00    0.00       1         __wrap_bind [106]
+-----------------------------------------------
+                0.00    0.00       1/1           Listen [59]
+[107]    0.0    0.00    0.00       1         __wrap_listen [107]
+                0.00    0.00       1/1           initListenQueue [70]
+-----------------------------------------------
+                0.00    0.00       1/1           Socket [60]
+[108]    0.0    0.00    0.00       1         __wrap_socket [108]
+                0.00    0.00       2/4           initBufferList [48]
+                0.00    0.00       1/2           find_free_socket_id [52]
+                0.00    0.00       1/1           clean_socket [64]
+                0.00    0.00       1/2           initStreamReceive [53]
+                0.00    0.00       1/2           initStreamSend [54]
+-----------------------------------------------
+
+ This table describes the call tree of the program, and was sorted by
+ the total amount of time spent in each function and its children.
+
+ Each entry in this table consists of several lines.  The line with the
+ index number at the left hand margin lists the current function.
+ The lines above it list the functions that called this function,
+ and the lines below it list the functions this one called.
+ This line lists:
+     index	A unique number given to each element of the table.
+		Index numbers are sorted numerically.
+		The index number is printed next to every function name so
+		it is easier to look up where the function is in the table.
+
+     % time	This is the percentage of the `total' time that was spent
+		in this function and its children.  Note that due to
+		different viewpoints, functions excluded by options, etc,
+		these numbers will NOT add up to 100%.
+
+     self	This is the total amount of time spent in this function.
+
+     children	This is the total amount of time propagated into this
+		function by its children.
+
+     called	This is the number of times the function was called.
+		If the function called itself recursively, the number
+		only includes non-recursive calls, and is followed by
+		a `+' and the number of recursive calls.
+
+     name	The name of the current function.  The index number is
+		printed after it.  If the function is a member of a
+		cycle, the cycle number is printed between the
+		function's name and the index number.
+
+
+ For the function's parents, the fields have the following meanings:
+
+     self	This is the amount of time that was propagated directly
+		from the function into this parent.
+
+     children	This is the amount of time that was propagated from
+		the function's children into this parent.
+
+     called	This is the number of times this parent called the
+		function `/' the total number of times the function
+		was called.  Recursive calls to the function are not
+		included in the number after the `/'.
+
+     name	This is the name of the parent.  The parent's index
+		number is printed after it.  If the parent is a
+		member of a cycle, the cycle number is printed between
+		the name and the index number.
+
+ If the parents of the function cannot be determined, the word
+ `<spontaneous>' is printed in the `name' field, and all the other
+ fields are blank.
+
+ For the function's children, the fields have the following meanings:
+
+     self	This is the amount of time that was propagated directly
+		from the child into the function.
+
+     children	This is the amount of time that was propagated from the
+		child's children to the function.
+
+     called	This is the number of times the function called
+		this child `/' the total number of times the child
+		was called.  Recursive calls by the child are not
+		listed in the number after the `/'.
+
+     name	This is the name of the child.  The child's index
+		number is printed after it.  If the child is a
+		member of a cycle, the cycle number is printed
+		between the name and the index number.
+
+ If there are any cycles (circles) in the call graph, there is an
+ entry for the cycle-as-a-whole.  This entry shows who called the
+ cycle (as parents) and the members of the cycle (as children.)
+ The `+' recursive calls entry shows the number of function calls that
+ were internal to the cycle, and the calls entry for each member shows,
+ for that member, how many times it was called from other members of
+ the cycle.
+
+Copyright (C) 2012-2020 Free Software Foundation, Inc.
+
+Copying and distribution of this file, with or without modification,
+are permitted in any medium without royalty provided the copyright
+notice and this notice are preserved.
+
+Index by function name
+
+   [9] Accept                 [36] findFreeBufferListID   [31] makeTCPPacket
+  [57] Bind                   [37] findSocket             [15] popListenQueue
+  [13] Close                  [27] find_arp_record        [75] print_ip_addr
+  [19] IPEthCallback          [51] find_evict_arp_record  [76] print_mac_address
+  [58] IP_init                [52] find_free_socket_id    [16] processTCPPacket
+  [59] Listen                 [29] forwardPacket          [21] pushListenQueue
+  [60] Socket                 [65] getDeviceIPAddress     [45] routing_frame_handler
+  [46] TCPBufferLen           [12] getSeq                 [77] routing_init
+  [18] TCPBufferPos           [30] get_checksum           [32] routing_query
+   [1] TCPMainThread          [66] get_ip_addr            [78] routing_routine
+   [2] TCPThreadRoutine       [67] get_ip_mask_addr       [42] sendBoardcastFrame
+  [10] __wrap_accept          [68] get_mac_addr           [28] sendFrame
+ [106] __wrap_bind            [25] get_time_ms            [33] sendIPPacket
+  [14] __wrap_close           [48] initBufferList         [34] sendTCPPacket
+ [107] __wrap_listen          [69] initDevice             [44] send_arp_boardcast
+   [7] __wrap_read            [70] initListenQueue        [49] send_route_request
+ [108] __wrap_socket          [53] initStreamReceive      [50] setFrameReceiveCallback
+   [6] __wrap_write           [54] initStreamSend         [79] setIPPacketReceiveCallback
+  [61] addDevice              [55] initTCPBuffer          [22] start_capture
+  [43] arp_frame_handler      [71] initTCPStack           [20] storePacket
+  [62] arp_init               [72] init_mutex              [4] str_echo
+  [63] arp_routine            [73] init_routing_entry     [35] tcp_checksum
+   [8] checkRetrans           [38] insertBufferList       [56] update_routing_table
+  [11] checkSendBuffer        [26] is_broadcast_mac       [17] writeReceiveBuffer
+  [64] clean_socket           [74] listenQueueLen         [47] writeSendBuffer
+  [24] compare_mac_addr       [40] maintainReceiveBuffer   [5] writen
+  [39] deleteBufferList       [41] maintainSendBuffer

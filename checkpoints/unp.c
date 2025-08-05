@@ -144,6 +144,15 @@ int Fork() {
   return rv;
 }
 
+int Close(int sockfd) {
+    int rv = close(sockfd);
+    if (rv < 0) {
+        printf("close failed %s\n", strerror(errno));
+        exit(-1);
+    }
+    return rv;
+}
+
 void Setns(const char* name) {
   char buf[128];
   static const char *ns_path = "/var/run/netns/";

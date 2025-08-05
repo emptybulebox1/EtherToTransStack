@@ -25,7 +25,7 @@ void str_echo(int sockfd, int sleep_) {
   } else if (n < 0) {
     printf("str_echo: read error\n");
   }
-  close(sockfd);
+  Close(sockfd);
 }
 
 int main(int argc, char *argv[]) {
@@ -48,7 +48,7 @@ int main(int argc, char *argv[]) {
   if (rv < 0) {
     printf("%s\n", strerror(errno));
   }
-  Listen(listenfd, SOMAXCONN);
+  Listen(listenfd, 128);
 
   for (loop = 0; loop < 3; loop++) {
     socklen_t clilen = sizeof(cliaddr);
